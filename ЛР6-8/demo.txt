@@ -1,0 +1,8 @@
+create 10 -1
+create 20 10
+create 30 10
+heartbit 100
+exec 20 time
+exec 20 start
+exec 30 time
+exec 20 start
